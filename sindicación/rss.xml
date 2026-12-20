@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Portfolio de Adrián Torres</title>
+    <link>https://togoad.github.io/My-portfolio/</link>
+    <description>Perfil, proyectos y formación de Adrián Torres, estudiante de ASIR interesado en sistemas, redes y ciberseguridad.</description>
+    <language>es-es</language>
+    <category>tecnología</category>
+    <category>sistemas</category>
+    <category>ciberseguridad</category>
+    <copyright>© 2026 Adrián Torres</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:25:03 +0100</lastBuildDate>
+    <item>
+      <title>Perfil de Adrián Torres</title>
+      <link>https://togoad.github.io/My-portfolio/index.html#perfil</link>
+      <description>Estudiante de ASIR en Córdoba, con interés en administración de sistemas, redes y ciberseguridad.</description>
+      <category>perfil</category>
+      <guid isPermaLink="true">https://togoad.github.io/My-portfolio/index.html#perfil</guid>
+      <pubDate>Wed, 18 Nov 2026 13:25:05 +0100</pubDate>
+    </item>
+    <item>
+      <title>Proyectos: ERP, desarrollo web y automatización</title>
+      <link>https://togoad.github.io/My-portfolio/index.html#proyectos</link>
+      <description>Presentación de las áreas de proyecto del portfolio: soluciones ERP, desarrollo web y automatización de tareas y procesos.</description>
+      <category>proyectos</category>
+      <guid isPermaLink="true">https://togoad.github.io/My-portfolio/index.html#proyectos</guid>
+      <pubDate>Wed, 18 Nov 2026 13:25:05 +0100</pubDate>
+    </item>
+    <item>
+      <title>Formación en ASIR</title>
+      <link>https://togoad.github.io/My-portfolio/index.html#formacion</link>
+      <description>Formación en Administración de Sistemas Informáticos en Red en el IES Medina Azahara.</description>
+      <category>formación</category>
+      <guid isPermaLink="true">https://togoad.github.io/My-portfolio/index.html#formacion</guid>
+      <pubDate>Thu, 03 Dec 2026 13:25:03 +0100</pubDate>
+    </item>
+    <item>
+      <title>Certificaciones</title>
+      <link>https://togoad.github.io/My-portfolio/index.html#certificaciones</link>
+      <description>Certificaciones relacionadas con redes y Cisco Packet Tracer. Actualmente no hay certificaciones de programación.</description>
+      <category>certificaciones</category>
+      <guid isPermaLink="true">https://togoad.github.io/My-portfolio/index.html#certificaciones</guid>
+      <pubDate>Thu, 03 Dec 2026 13:25:03 +0100</pubDate>
+    </item>
+    <item>
+      <title>IA y ciberseguridad: un campo en constante avance</title>
+      <link>https://togoad.github.io/My-portfolio/index.html#video-ia</link>
+      <description>Vídeo complementario sobre el avance de la inteligencia artificial y su relación con la ciberseguridad.</description>
+      <category>ciberseguridad</category>
+      <guid isPermaLink="true">https://togoad.github.io/My-portfolio/index.html#video-ia</guid>
+      <pubDate>Fri, 27 Nov 2026 11:13:51 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
